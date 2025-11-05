@@ -1,0 +1,1 @@
+# drupal-spotlight-content-type
